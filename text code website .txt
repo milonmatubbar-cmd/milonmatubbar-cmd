@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fioreria Pace & Memoria — Fiori Freschi, Artificiali & Cimitero a Como (Monte Olimpino)</title>
+    <meta name="description" content="Fioreria a Como (Monte Olimpino) in Via Carlo Maderno, 1 vicino al cimitero. Fiori freschi, fiori artificiali, vasi, candele e lumini. Ordini diretti su WhatsApp, telefono e PayPal, con consegna a domicilio (5-8 km da Como) e alla tomba.">
+    <meta name="keywords" content="fioreria Como, Monte Olimpino, fiori cimitero Como, consegna fiori a domicilio Como, fiori freschi, fiori artificiali, vasi, candele, lumini votivi, Via Carlo Maderno 1">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Fioreria Pace & Memoria — Como (Monte Olimpino)">
+    <meta property="og:description" content="Fiori freschi, artificiali, vasi e candele vicino al cimitero di Monte Olimpino. Ordina su WhatsApp, telefono o PayPal con consegna a domicilio e alla tomba.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Florist",
+      "name": "Fioreria Pace & Memoria",
+      "description": "Fiori freschi, fiori artificiali, vasi, candele e lumini accanto al cimitero di Monte Olimpino a Como. Consegna a domicilio entro 5-8 km da Como e consegna alla tomba.",
+      "telephone": "+393899477932",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via Carlo Maderno, 1",
+        "addressLocality": "Como",
+        "addressRegion": "Lombardia",
+        "postalCode": "22100",
+        "addressCountry": "IT"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:15",
+          "closes": "12:45"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "14:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": 45.829,
+          "longitude": 9.054
+        },
+        "geoRadius": "8000"
+      },
+      "paymentAccepted": "Cash, PayPal, WhatsApp Order",
+      "currenciesAccepted": "EUR"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        sage: {
+                            50: '#f4f7f5',
+                            100: '#e6ede8',
+                            600: '#3b634b',
+                            700: '#2e4f3b',
+                            800: '#254030',
+                            900: '#1f3528',
+                        },
+                        warm: {
+                            50: '#faf8f5',
+                            100: '#f3efe8',
+                            200: '#e5ddd0',
+                            800: '#3d362e',
+                            900: '#29241e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .product-card:hover .product-img {
+            transform: scale(1.04);
+        }
+        .product-img {
+            transition: transform 0.35s ease;
+        }
+    </style>
+</head>
+<body class="bg-warm-50 text-warm-900 font-sans antialiased selection:bg-sage-700 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-sage-900 text-sage-100 text-xs sm:text-sm py-2 px-4 text-center">
+        <span class="font-medium">Via Carlo Maderno, 1 — Como (Monte Olimpino)</span> • Vicino Autolavaggio e Cimitero • Consegna a domicilio (5–8 km da Como) &amp; alla tomba
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-warm-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-full bg-sage-800 text-white flex items-center justify-center font-serif text-xl font-bold shadow-sm">
+                    ✿
+                </div>
+                <div>
+                    <span class="font-serif text-lg sm:text-2xl font-bold text-sage-900 tracking-tight block leading-none">Fioreria Pace &amp; Memoria</span>
+                    <span class="text-[11px] text-sage-700 font-medium tracking-wide">Monte Olimpino • Como</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-warm-800">
+                <a href="#prodotti" class="hover:text-sage-700 transition">Catalogo</a>
+                <a href="#servizi" class="hover:text-sage-700 transition">Consegne &amp; Ordini</a>
+                <a href="#qr-code" class="hover:text-sage-700 transition">QR Code</a>
+                <a href="#contatti" class="hover:text-sage-700 transition">Orari e Posizione</a>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a id="header-call-btn" href="tel:+393899477932" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-sage-700 text-sage-800 hover:bg-sage-50 text-sm font-semibold transition">
+                    <span>📞</span>
+                    <span>Chiama</span>
+                </a>
+                <button onclick="toggleCart(true)" class="relative inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sage-800 hover:bg-sage-900 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    <span>🛒</span>
+                    <span>Carrello</span>
+                    <span id="cart-count" class="ml-0.5 bg-amber-400 text-warm-900 text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-sage-100/70 via-warm-50 to-warm-50 pt-10 pb-14 sm:pt-16 sm:pb-20 border-b border-warm-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sage-200 text-sage-800 text-xs sm:text-sm font-medium shadow-xs">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    Accanto al Cimitero • Via Carlo Maderno, 1, Como (Monte Olimpino)
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-warm-900 leading-[1.1]">
+                    Fiori freschi, artificiali, vasi e candele con <span class="text-sage-800 italic">cura e rispetto</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-warm-800/90 leading-relaxed max-w-2xl">
+                    Siamo a <strong>Monte Olimpino (Como)</strong>, in <strong>Via Carlo Maderno, 1</strong> (vicino all'autolavaggio e al cimitero). Ordina direttamente tramite <strong>PayPal</strong>, <strong>WhatsApp</strong> o <strong>telefono</strong>, con ritiro in negozio, <strong>consegna a domicilio entro 5–8 km da Como</strong> o posa diretta sulla tomba.
+                </p>
+
+                <div class="flex flex-wrap gap-3 pt-1">
+                    <a href="#prodotti" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-sage-800 hover:bg-sage-900 text-white font-semibold shadow-md transition">
+                        <span>Sfoglia il Catalogo</span>
+                        <span>↓</span>
+                    </a>
+                    <button onclick="quickWhatsAppInquiry()" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold shadow-md transition cursor-pointer">
+                        <span>💬 Ordina su WhatsApp</span>
+                    </button>
+                    <a id="hero-call-btn" href="tel:+393899477932" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white hover:bg-warm-100 text-warm-900 border border-warm-200 font-semibold transition">
+                        <span>📞 +39 389 947 7932</span>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 text-xs sm:text-sm">
+                    <div class="bg-white p-3 rounded-xl border border-warm-200">
+                        <div class="font-bold text-sage-900">Fiori Freschi &amp; Finti</div>
+                        <div class="text-warm-800/75 text-xs mt-0.5">Mazzi, rose, crisantemi</div>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-warm-200">
+                        <div class="font-bold text-sage-900">Vasi &amp; Candele</div>
+                        <div class="text-warm-800/75 text-xs mt-0.5">Lumini, LED e accessori</div>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-warm-200">
+                        <div class="font-bold text-sage-900">A Casa (5–8 km)</div>
+                        <div class="text-warm-800/75 text-xs mt-0.5">Consegna zona Como</div>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-warm-200">
+                        <div class="font-bold text-sage-900">PayPal &amp; WhatsApp</div>
+                        <div class="text-warm-800/75 text-xs mt-0.5">Ordine diretto e veloce</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5">
+                <div class="relative rounded-3xl overflow-hidden shadow-xl border border-warm-200 bg-white">
+                    <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=1000&q=80" alt="Composizioni floreali e fiori freschi in fioreria" class="w-full h-80 sm:h-[430px] object-cover">
+                    <div class="p-5 bg-white border-t border-warm-100 flex items-center justify-between gap-4">
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-sage-700 font-semibold">Orari di Apertura</p>
+                            <p class="text-sm font-bold text-warm-900">08:15–12:45 • 14:00–17:00</p>
+                        </div>
+                        <a href="#contatti" class="text-xs sm:text-sm font-semibold text-sage-800 hover:underline shrink-0">
+                            Indicazioni →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter & Catalog -->
+    <section id="prodotti" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-sage-700 font-bold">Il Nostro Catalogo</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-warm-900 mt-1">Seleziona i Prodotti</h2>
+                <p class="text-sm sm:text-base text-warm-800/80 mt-1">Aggiungi al carrello per pagare con PayPal o inviare l'ordine su WhatsApp, oppure ordina subito un singolo articolo.</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div id="category-tabs" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"></div>
+    </section>
+
+    <!-- How Ordering & Delivery Works -->
+    <section id="servizi" class="py-14 sm:py-20 bg-sage-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12">
+                <span class="text-xs uppercase tracking-widest text-amber-300 font-bold">Ordini Semplici e Diretti</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Come Ordinare e Ricevere i Prodotti</h2>
+                <p class="text-sage-100/85 mt-2 text-sm sm:text-base">Puoi ritirare in negozio, chiedere la consegna a domicilio entro 5–8 km da Como o far posare fiori e lumini direttamente sulla tomba.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-sage-800/80 border border-sage-700 rounded-2xl p-6 space-y-3">
+                    <div class="w-11 h-11 rounded-xl bg-amber-400 text-warm-900 flex items-center justify-center text-xl font-bold">💳</div>
+                    <h3 class="font-serif text-2xl font-bold">Pagamento con PayPal</h3>
+                    <p class="text-sm text-sage-100/85 leading-relaxed">
+                        Aggiungi i prodotti al carrello, scegli ritiro, consegna a domicilio (5–8 km da Como) o posa sulla tomba e completa il pagamento direttamente tramite PayPal.
+                    </p>
+                </div>
+
+                <div class="bg-sage-800/80 border border-sage-700 rounded-2xl p-6 space-y-3">
+                    <div class="w-11 h-11 rounded-xl bg-[#25D366] text-white flex items-center justify-center text-xl font-bold">💬</div>
+                    <h3 class="font-serif text-2xl font-bold">Ordine Veloce su WhatsApp</h3>
+                    <p class="text-sm text-sage-100/85 leading-relaxed">
+                        Un clic e si apre WhatsApp con l'elenco dei prodotti, l'importo, l'indirizzo di casa o i dettagli della tomba già pronti per il numero <strong>+39 389 947 7932</strong>.
+                    </p>
+                </div>
+
+                <div class="bg-sage-800/80 border border-sage-700 rounded-2xl p-6 space-y-3">
+                    <div class="w-11 h-11 rounded-xl bg-white text-sage-900 flex items-center justify-center text-xl font-bold">📞</div>
+                    <h3 class="font-serif text-2xl font-bold">Chiamata Diretta</h3>
+                    <p class="text-sm text-sage-100/85 leading-relaxed">
+                        Preferisci parlare a voce per composizioni su misura, disponibilità di fiori o consegna a domicilio (5–8 km)? Chiamaci al <strong>+39 389 947 7932</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Code & Link Sharing Section -->
+    <section id="qr-code" class="py-14 sm:py-16 bg-sage-50 border-b border-warm-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4">
+                <span class="text-xs uppercase tracking-widest text-sage-700 font-bold">Condivisione &amp; Negozio</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-warm-900">QR Code per il Negozio e i Clienti</h2>
+                <p class="text-sm sm:text-base text-warm-800/85 leading-relaxed">
+                    Una volta pubblicato il sito su un link reale (ad esempio il tuo dominio o link gratuito), inserisci qui l'indirizzo del sito per generare subito il <strong>QR Code</strong> da stampare sul bancone, sui biglietti o da inviare su WhatsApp.
+                </p>
+
+                <div class="space-y-2 pt-1">
+                    <label for="qr-url-input" class="block text-xs font-semibold uppercase tracking-wide text-warm-800">Link del Sito Web</label>
+                    <div class="flex flex-col sm:flex-row gap-2.5">
+                        <input id="qr-url-input" type="url" value="https://fioreriapacememoria.it" oninput="updateQrCode()" placeholder="https://tuosito.it" class="flex-1 px-4 py-2.5 rounded-xl bg-white border border-warm-200 text-sm focus:outline-none focus:ring-2 focus:ring-sage-600">
+                        <button type="button" onclick="copySiteLink()" class="px-4 py-2.5 rounded-xl bg-sage-800 hover:bg-sage-900 text-white text-sm font-semibold transition cursor-pointer shrink-0">
+                            Copia Link
+                        </button>
+                    </div>
+                    <p id="copy-feedback" class="text-xs text-emerald-700 font-medium hidden">Link copiato negli appunti!</p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="bg-white p-6 rounded-3xl border border-warm-200 shadow-sm text-center space-y-3 max-w-xs w-full">
+                    <p class="font-serif text-xl font-bold text-sage-900">Fioreria Pace &amp; Memoria</p>
+                    <div id="qrcode-box" class="flex justify-center py-2"></div>
+                    <p id="qr-url-display" class="text-xs text-warm-800/75 break-all font-medium">https://fioreriapacememoria.it</p>
+                    <p class="text-[11px] text-sage-700">Scansiona per aprire il catalogo e ordinare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location, Hours & Contact -->
+    <section id="contatti" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+            <div class="lg:col-span-6 bg-white rounded-3xl border border-warm-200 p-6 sm:p-8 shadow-xs flex flex-col justify-between space-y-6">
+                <div class="space-y-4">
+                    <span class="text-xs uppercase tracking-widest text-sage-700 font-bold">Dove Siamo</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-warm-900">Visita il Negozio a Monte Olimpino</h2>
+                    <p class="text-sm sm:text-base text-warm-800/80">
+                        Ci troviamo accanto al cimitero e vicino all'autolavaggio a Monte Olimpino (Como). Effettuiamo anche <strong>consegna a domicilio entro 5–8 km da Como</strong> e posa sulla tomba.
+                    </p>
+
+                    <div class="space-y-3 pt-2 text-sm">
+                        <div class="flex items-start gap-3">
+                            <span class="text-lg">📍</span>
+                            <div>
+                                <strong class="block text-warm-900">Indirizzo:</strong>
+                                <span class="text-warm-800/85">Via Carlo Maderno, 1, Como (Monte Olimpino) — Vicino Autolavaggio e Cimitero</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <span class="text-lg">🕒</span>
+                            <div>
+                                <strong class="block text-warm-900">Orari di Apertura:</strong>
+                                <span class="text-warm-800/85">Mattina: 08:15 – 12:45 | Pomeriggio: 14:00 – 17:00</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <span class="text-lg">📱</span>
+                            <div>
+                                <strong class="block text-warm-900">Telefono &amp; WhatsApp:</strong>
+                                <span class="text-warm-800/85">+39 389 947 7932</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <span class="text-lg">🚚</span>
+                            <div>
+                                <strong class="block text-warm-900">Consegne:</strong>
+                                <span class="text-warm-800/85">Ritiro in negozio • A domicilio entro 5–8 km da Como • Alla tomba / cimitero</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a id="maps-link" href="https://www.google.com/maps/search/?api=1&query=Via+Carlo+Maderno+1+Como+Monte+Olimpino" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-sage-800 hover:bg-sage-900 text-white text-sm font-semibold transition">
+                        <span>🗺️ Apri su Google Maps</span>
+                    </a>
+                    <button onclick="quickWhatsAppInquiry()" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white text-sm font-semibold transition cursor-pointer">
+                        <span>💬 Scrivici su WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 rounded-3xl overflow-hidden border border-warm-200 shadow-xs min-h-[340px]">
+                <iframe
+                    title="Mappa Fioreria Via Carlo Maderno 1 Como Monte Olimpino"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=9.038%2C45.820%2C9.072%2C45.840&amp;layer=mapnik&amp;marker=45.829%2C9.054"
+                    class="w-full h-full min-h-[340px] border-0"
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-warm-900 text-warm-100 py-10 border-t border-warm-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <div>
+                <span class="font-serif text-xl font-bold text-white">Fioreria Pace &amp; Memoria</span>
+                <p class="text-warm-200/70 text-xs mt-0.5">Via Carlo Maderno, 1, Como (Monte Olimpino) • Orari: 08:15–12:45 e 14:00–17:00</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <a id="footer-call-btn" href="tel:+393899477932" class="hover:text-amber-300 transition">📞 +39 389 947 7932</a>
+                <span>•</span>
+                <button onclick="quickWhatsAppInquiry()" class="hover:text-[#25D366] transition cursor-pointer">WhatsApp</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <button onclick="quickWhatsAppInquiry()" aria-label="Ordina su WhatsApp" class="fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-xl flex items-center justify-center text-2xl transition hover:scale-105 cursor-pointer">
+        💬
+    </button>
+
+    <!-- Slide-over Cart & Checkout Drawer -->
+    <div id="cart-backdrop" onclick="toggleCart(false)" class="fixed inset-0 z-50 bg-black/50 hidden opacity-0 transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-5 border-b border-warm-200 flex items-center justify-between bg-warm-50">
+            <div>
+                <h3 class="font-serif text-2xl font-bold text-warm-900">Il Tuo Carrello</h3>
+                <p class="text-xs text-warm-800/70">Paga con PayPal o invia l'ordine su WhatsApp</p>
+            </div>
+            <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full hover:bg-warm-200 flex items-center justify-center text-lg font-bold cursor-pointer">✕</button>
+        </div>
+
+        <div id="cart-items" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+
+        <div id="cart-footer" class="p-5 border-t border-warm-200 bg-warm-50 space-y-4 hidden">
+            <!-- Delivery Option -->
+            <div class="space-y-2">
+                <label class="block text-xs font-bold uppercase tracking-wider text-warm-800">Modalità di Ritiro / Consegna</label>
+                <div class="grid grid-cols-3 gap-2 text-xs">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="deliveryType" value="pickup" checked onchange="updateDeliveryFields()" class="peer sr-only">
+                        <div class="p-2.5 rounded-xl border border-warm-200 bg-white peer-checked:border-sage-800 peer-checked:bg-sage-50 text-center font-semibold">
+                            🏪 Ritiro Negozio
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="deliveryType" value="home" onchange="updateDeliveryFields()" class="peer sr-only">
+                        <div class="p-2.5 rounded-xl border border-warm-200 bg-white peer-checked:border-sage-800 peer-checked:bg-sage-50 text-center font-semibold">
+                            🏠 A Casa (5–8 km)
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="deliveryType" value="grave" onchange="updateDeliveryFields()" class="peer sr-only">
+                        <div class="p-2.5 rounded-xl border border-warm-200 bg-white peer-checked:border-sage-800 peer-checked:bg-sage-50 text-center font-semibold">
+                            🕊️ Alla Tomba
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Home Delivery Fields -->
+            <div id="home-delivery-fields" class="hidden space-y-2.5 bg-white p-3.5 rounded-xl border border-warm-200 text-xs">
+                <p class="font-semibold text-sage-900">Consegna a domicilio (entro 5–8 km da Como):</p>
+                <input id="home-address" type="text" placeholder="Via, numero civico e zona/città (es. Via ... Como)" class="w-full px-3 py-2 rounded-lg border border-warm-200 focus:outline-none focus:ring-2 focus:ring-sage-600">
+                <input id="home-intercom" type="text" placeholder="Citofono / Piano / Note per la consegna" class="w-full px-3 py-2 rounded-lg border border-warm-200 focus:outline-none focus:ring-2 focus:ring-sage-600">
+            </div>
+
+            <!-- Grave Delivery Fields -->
+            <div id="grave-delivery-fields" class="hidden space-y-2.5 bg-white p-3.5 rounded-xl border border-warm-200 text-xs">
+                <p class="font-semibold text-sage-900">Dettagli per la posa sulla tomba / cimitero:</p>
+                <input id="grave-details" type="text" placeholder="Nome del defunto / Settore / Campo / Numero tomba" class="w-full px-3 py-2 rounded-lg border border-warm-200 focus:outline-none focus:ring-2 focus:ring-sage-600">
+                <input id="grave-note" type="text" placeholder="Messaggio sul biglietto / dedica (opzionale)" class="w-full px-3 py-2 rounded-lg border border-warm-200 focus:outline-none focus:ring-2 focus:ring-sage-600">
+            </div>
+
+            <!-- Customer Name -->
+            <div>
+                <input id="customer-name" type="text" placeholder="Il tuo nome (opzionale)" class="w-full px-3.5 py-2 rounded-xl border border-warm-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-sage-600">
+            </div>
+
+            <!-- Total -->
+            <div class="flex items-center justify-between text-base font-bold text-warm-900 pt-1">
+                <span>Totale Stimato</span>
+                <span id="cart-total" class="text-xl text-sage-900">€0.00</span>
+            </div>
+
+            <!-- Action Buttons: PayPal, WhatsApp, Call -->
+            <div class="space-y-2.5">
+                <button onclick="checkoutWithPayPal()" class="w-full py-3 px-4 rounded-xl bg-[#0070BA] hover:bg-[#005ea6] text-white font-semibold text-sm shadow-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                    <span>💳 Paga con PayPal</span>
+                </button>
+                <button onclick="checkoutWithWhatsApp()" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold text-sm shadow-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                    <span>💬 Ordina su WhatsApp</span>
+                </button>
+                <a id="cart-call-btn" href="tel:+393899477932" class="w-full py-2.5 px-4 rounded-xl border border-warm-300 bg-white hover:bg-warm-100 text-warm-900 font-semibold text-xs flex items-center justify-center gap-2 transition">
+                    <span>📞 Chiama per ordinare: +39 389 947 7932</span>
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <script>
+        // =====================================================================
+        // CONFIGURAZIONE NEGOZIO — Aggiorna qui il tuo username PayPal se serve
+        // =====================================================================
+        const SHOP_CONFIG = {
+            shopName: "Fioreria Pace & Memoria",
+            phoneDisplay: "+39 389 947 7932",
+            phoneTel: "+393899477932",
+            whatsappNumber: "393899477932",
+            paypalMeUsername: "TuoNomePayPal", // Sostituisci con il tuo username PayPal.Me
+            currency: "EUR",
+            currencySymbol: "€",
+            address: "Via Carlo Maderno, 1, Como (Monte Olimpino) - Vicino Autolavaggio e Cimitero",
+            hours: "Mattina 08:15–12:45 | Pomeriggio 14:00–17:00",
+            deliveryArea: "Consegna a domicilio entro 5–8 km da Como e consegna alla tomba"
+        };
+
+        const CATEGORIES = [
+            { id: "all", label: "Tutti" },
+            { id: "fresh", label: "Fiori Freschi" },
+            { id: "artificial", label: "Fiori Artificiali" },
+            { id: "pots", label: "Vasi e Portafiori" },
+            { id: "candles", label: "Candele e Lumini" },
+            { id: "accessories", label: "Accessori" }
+        ];
+
+        const PRODUCTS = [
+            {
+                id: 1,
+                name: "Mazzo di Rose Bianche Fresche",
+                category: "fresh",
+                categoryLabel: "Fiori Freschi",
+                price: 22.00,
+                unit: "mazzo",
+                image: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&q=80",
+                description: "Rose bianche fresche selezionate con verde ornamentale, ideali per omaggio e memoria."
+            },
+            {
+                id: 2,
+                name: "Composizione di Crisantemi e Fiori di Stagione",
+                category: "fresh",
+                categoryLabel: "Fiori Freschi",
+                price: 18.50,
+                unit: "composizione",
+                image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80",
+                description: "Composizione fresca curata a mano, perfetta per il cimitero o per la casa."
+            },
+            {
+                id: 3,
+                name: "Bouquet Misto Fresco con Gigli e Gypsophila",
+                category: "fresh",
+                categoryLabel: "Fiori Freschi",
+                price: 25.00,
+                unit: "bouquet",
+                image: "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=800&q=80",
+                description: "Fiori freschi profumati confezionati con eleganza per consegna a domicilio o ritiro."
+            },
+            {
+                id: 4,
+                name: "Mazzo di Fiori Artificiali Resistenti al Sole e Pioggia",
+                category: "artificial",
+                categoryLabel: "Fiori Artificiali",
+                price: 16.00,
+                unit: "mazzo",
+                image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=80",
+                description: "Fiori sintetici di qualità pensati per durare a lungo all'aperto sulla tomba."
+            },
+            {
+                id: 5,
+                name: "Composizioni Artificiali con Ortensie e Calle",
+                category: "artificial",
+                categoryLabel: "Fiori Artificiali",
+                price: 24.00,
+                unit: "composizione",
+                image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=80",
+                description: "Aspetto naturale e ordinato tutto l'anno senza necessità di manutenzione."
+            },
+            {
+                id: 6,
+                name: "Vaso con Puntale per Cimitero",
+                category: "pots",
+                categoryLabel: "Vasi e Portafiori",
+                price: 12.50,
+                unit: "pz",
+                image: "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=800&q=80",
+                description: "Vaso stabile con puntale per fissaggio sicuro nel terreno o nella fioriera."
+            },
+            {
+                id: 7,
+                name: "Vaso Decorativo in Ceramica per Casa e Giardino",
+                category: "pots",
+                categoryLabel: "Vasi e Portafiori",
+                price: 15.00,
+                unit: "pz",
+                image: "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=800&q=80",
+                description: "Vaso resistente per piante e fiori freschi in casa, sul balcone o in memoria."
+            },
+            {
+                id: 8,
+                name: "Lumino Votivo Rosso a Lunga Durata",
+                category: "candles",
+                categoryLabel: "Candele e Lumini",
+                price: 4.50,
+                unit: "pz",
+                image: "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=80",
+                description: "Lumino votivo in contenitore protettivo, ideale per lapidi e cimitero."
+            },
+            {
+                id: 9,
+                name: "Candela LED Ricaricabile / a Batteria per Tomba",
+                category: "candles",
+                categoryLabel: "Candele e Lumini",
+                price: 9.00,
+                unit: "pz",
+                image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80",
+                description: "Luce calda e sicura resistente alle intemperie con lunga autonomia."
+            },
+            {
+                id: 10,
+                name: "Set Candele Profumate & Articoli Vari",
+                category: "candles",
+                categoryLabel: "Candele e Lumini",
+                price: 11.00,
+                unit: "set",
+                image: "https://images.unsplash.com/photo-1570823635306-250abb06d4b0?auto=format&fit=crop&w=800&q=80",
+                description: "Candele e piccoli articoli utili per la casa o per accompagnare un omaggio floreale."
+            },
+            {
+                id: 11,
+                name: "Spugna Floreale, Nastri, Biglietto & Accessori",
+                category: "accessories",
+                categoryLabel: "Accessori",
+                price: 5.00,
+                unit: "kit",
+                image: "https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=800&q=80",
+                description: "Materiale per composizioni, nastri, supporto e biglietto di dedica personalizzato."
+            }
+        ];
+
+        let activeCategory = "all";
+        let cart = [];
+        let qrInstance = null;
+
+        function formatPrice(amount) {
+            return `${SHOP_CONFIG.currencySymbol}${amount.toFixed(2)}`;
+        }
+
+        function initContactLinks() {
+            const telHref = `tel:${SHOP_CONFIG.phoneTel}`;
+            ["header-call-btn", "hero-call-btn", "footer-call-btn", "cart-call-btn"].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.href = telHref;
+            });
+            updateQrCode();
+        }
+
+        function updateQrCode() {
+            const input = document.getElementById("qr-url-input");
+            const display = document.getElementById("qr-url-display");
+            const box = document.getElementById("qrcode-box");
+            if (!input || !box || typeof QRCode === "undefined") return;
+
+            const url = (input.value || "").trim() || "https://fioreriapacememoria.it";
+            if (display) display.textContent = url;
+
+            box.innerHTML = "";
+            qrInstance = new QRCode(box, {
+                text: url,
+                width: 176,
+                height: 176,
+                colorDark: "#1f3528",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.M
+            });
+        }
+
+        function copySiteLink() {
+            const input = document.getElementById("qr-url-input");
+            const feedback = document.getElementById("copy-feedback");
+            if (!input) return;
+            const textToCopy = (input.value || "").trim() || "https://fioreriapacememoria.it";
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(textToCopy).then(() => {
+                    if (feedback) {
+                        feedback.classList.remove("hidden");
+                        setTimeout(() => feedback.classList.add("hidden"), 2500);
+                    }
+                });
+            }
+        }
+
+        function renderTabs() {
+            const tabsContainer = document.getElementById("category-tabs");
+            tabsContainer.innerHTML = CATEGORIES.map(cat => {
+                const isActive = cat.id === activeCategory;
+                return `
+                    <button
+                        onclick="selectCategory('${cat.id}')"
+                        class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer ${
+                            isActive
+                                ? "bg-sage-800 text-white shadow-sm"
+                                : "bg-white text-warm-800 border border-warm-200 hover:bg-warm-100"
+                        }"
+                    >
+                        ${cat.label}
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function selectCategory(categoryId) {
+            activeCategory = categoryId;
+            renderTabs();
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById("products-grid");
+            const filtered = activeCategory === "all"
+                ? PRODUCTS
+                : PRODUCTS.filter(p => p.category === activeCategory);
+
+            grid.innerHTML = filtered.map(product => `
+                <article class="product-card bg-white rounded-2xl border border-warm-200 overflow-hidden shadow-xs hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden bg-warm-100">
+                            <img src="${product.image}" alt="${product.name}" class="product-img w-full h-full object-cover" loading="lazy">
+                            <span class="absolute top-3 left-3 bg-white/95 backdrop-blur text-sage-900 text-[11px] font-bold px-3 py-1 rounded-full shadow-xs">
+                                ${product.categoryLabel}
+                            </span>
+                        </div>
+                        <div class="p-5">
+                            <div class="flex items-start justify-between gap-3">
+                                <h3 class="font-serif text-xl font-bold text-warm-900 leading-snug">${product.name}</h3>
+                                <span class="text-lg font-bold text-sage-900 shrink-0">${formatPrice(product.price)}</span>
+                            </div>
+                            <p class="text-xs text-warm-800/60 mt-0.5">Prezzo per ${product.unit}</p>
+                            <p class="text-sm text-warm-800/80 mt-2.5 leading-relaxed">${product.description}</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-2 flex flex-col gap-2">
+                        <button onclick="addToCart(${product.id}, true)" class="w-full py-2.5 px-4 rounded-xl bg-sage-800 hover:bg-sage-900 text-white text-sm font-semibold transition cursor-pointer">
+                            + Aggiungi al Carrello
+                        </button>
+                        <div class="grid grid-cols-2 gap-2">
+                            <button onclick="orderSingleWhatsApp(${product.id})" class="py-2 px-3 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 text-[#15803d] text-xs font-bold transition cursor-pointer">
+                                💬 WhatsApp
+                            </button>
+                            <button onclick="paySinglePayPal(${product.id})" class="py-2 px-3 rounded-xl bg-[#0070BA]/10 hover:bg-[#0070BA]/20 text-[#005ea6] text-xs font-bold transition cursor-pointer">
+                                💳 PayPal
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join("");
+        }
+
+        function addToCart(productId, openDrawer = false) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+
+            updateCartUI();
+            if (openDrawer) toggleCart(true);
+        }
+
+        function changeQuantity(productId, delta) {
+            const item = cart.find(i => i.id === productId);
+            if (!item) return;
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== productId);
+            }
+            updateCartUI();
+        }
+
+        function removeFromCart(productId) {
+            cart = cart.filter(i => i.id !== productId);
+            updateCartUI();
+        }
+
+        function getCartTotal() {
+            return cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        }
+
+        function updateCartUI() {
+            const countEl = document.getElementById("cart-count");
+            const itemsEl = document.getElementById("cart-items");
+            const footerEl = document.getElementById("cart-footer");
+            const totalEl = document.getElementById("cart-total");
+
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            countEl.textContent = totalQty;
+
+            if (cart.length === 0) {
+                footerEl.classList.add("hidden");
+                itemsEl.innerHTML = `
+                    <div class="text-center py-16 space-y-3">
+                        <div class="text-4xl">🛒</div>
+                        <p class="font-serif text-xl font-bold text-warm-900">Il carrello è vuoto</p>
+                        <p class="text-sm text-warm-800/70">Scegli fiori freschi, fiori artificiali, vasi o candele dal catalogo.</p>
+                        <button onclick="toggleCart(false)" class="mt-2 px-5 py-2.5 rounded-xl bg-sage-800 text-white text-sm font-semibold cursor-pointer">
+                            Vai al Catalogo
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            footerEl.classList.remove("hidden");
+            totalEl.textContent = formatPrice(getCartTotal());
+
+            itemsEl.innerHTML = cart.map(item => `
+                <div class="flex gap-3.5 bg-warm-50 p-3 rounded-2xl border border-warm-200 items-center">
+                    <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="font-semibold text-sm text-warm-900 truncate">${item.name}</h4>
+                        <p class="text-xs text-sage-800 font-bold mt-0.5">${formatPrice(item.price)} cad. • Tot: ${formatPrice(item.price * item.qty)}</p>
+                        <div class="flex items-center gap-2 mt-2">
+                            <button onclick="changeQuantity(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-white border border-warm-200 font-bold text-sm hover:bg-warm-100 cursor-pointer">−</button>
+                            <span class="text-xs font-bold px-1">${item.qty}</span>
+                            <button onclick="changeQuantity(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-white border border-warm-200 font-bold text-sm hover:bg-warm-100 cursor-pointer">+</button>
+                            <button onclick="removeFromCart(${item.id})" class="ml-auto text-xs text-red-600 hover:underline cursor-pointer">Rimuovi</button>
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function toggleCart(show) {
+            const backdrop = document.getElementById("cart-backdrop");
+            const drawer = document.getElementById("cart-drawer");
+            if (show) {
+                backdrop.classList.remove("hidden");
+                setTimeout(() => {
+                    backdrop.classList.remove("opacity-0");
+                    drawer.classList.remove("translate-x-full");
+                }, 10);
+            } else {
+                backdrop.classList.add("opacity-0");
+                drawer.classList.add("translate-x-full");
+                setTimeout(() => {
+                    backdrop.classList.add("hidden");
+                }, 300);
+            }
+        }
+
+        function updateDeliveryFields() {
+            const type = document.querySelector('input[name="deliveryType"]:checked')?.value;
+            const homeFields = document.getElementById("home-delivery-fields");
+            const graveFields = document.getElementById("grave-delivery-fields");
+            homeFields.classList.toggle("hidden", type !== "home");
+            graveFields.classList.toggle("hidden", type !== "grave");
+        }
+
+        function buildOrderSummaryText() {
+            const name = document.getElementById("customer-name")?.value.trim();
+            const type = document.querySelector('input[name="deliveryType"]:checked')?.value || "pickup";
+            const homeAddress = document.getElementById("home-address")?.value.trim();
+            const homeIntercom = document.getElementById("home-intercom")?.value.trim();
+            const graveDetails = document.getElementById("grave-details")?.value.trim();
+            const graveNote = document.getElementById("grave-note")?.value.trim();
+
+            let lines = [`Buongiorno *${SHOP_CONFIG.shopName}*, vorrei effettuare questo ordine:`];
+            if (name) lines.push(`👤 Nome: ${name}`);
+            lines.push("");
+
+            cart.forEach(item => {
+                lines.push(`• ${item.name} x${item.qty} — ${formatPrice(item.price * item.qty)}`);
+            });
+
+            lines.push("");
+            lines.push(`💶 *Totale: ${formatPrice(getCartTotal())}*`);
+
+            if (type === "home") {
+                lines.push("🚚 Modalità: *Consegna a Domicilio (entro 5–8 km da Como)*");
+                if (homeAddress) lines.push(`🏠 Indirizzo: ${homeAddress}`);
+                if (homeIntercom) lines.push(`🔔 Citofono/Piano/Note: ${homeIntercom}`);
+            } else if (type === "grave") {
+                lines.push("🕊️ Modalità: *Consegna alla Tomba / Cimitero*");
+                if (graveDetails) lines.push(`🪦 Tomba / Defunto: ${graveDetails}`);
+                if (graveNote) lines.push(`✉️ Biglietto / Dedica: ${graveNote}`);
+            } else {
+                lines.push("🏪 Modalità: *Ritiro in Negozio* (Via Carlo Maderno, 1, Como - Monte Olimpino)");
+            }
+
+            return lines.join("\n");
+        }
+
+        function openWhatsAppWithText(text) {
+            const url = `https://wa.me/${SHOP_CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`;
+            window.open(url, "_blank", "noopener,noreferrer");
+        }
+
+        function checkoutWithWhatsApp() {
+            if (cart.length === 0) return;
+            openWhatsAppWithText(buildOrderSummaryText());
+        }
+
+        function orderSingleWhatsApp(productId) {
+            const p = PRODUCTS.find(item => item.id === productId);
+            if (!p) return;
+            const msg = `Buongiorno *${SHOP_CONFIG.shopName}*, vorrei ordinare:\n• ${p.name} (${formatPrice(p.price)} / ${p.unit})\n\nPosso chiedere disponibilità e ritiro/consegna (a casa entro 5–8 km da Como o alla tomba)?`;
+            openWhatsAppWithText(msg);
+        }
+
+        function openPayPalAmount(amount) {
+            const cleanAmount = Number(amount).toFixed(2);
+            const paypalUrl = `https://www.paypal.com/paypalme/${SHOP_CONFIG.paypalMeUsername}/${cleanAmount}${SHOP_CONFIG.currency}`;
+            window.open(paypalUrl, "_blank", "noopener,noreferrer");
+        }
+
+        function checkoutWithPayPal() {
+            if (cart.length === 0) return;
+            const total = getCartTotal();
+            openPayPalWithSummary(total, buildOrderSummaryText());
+        }
+
+        function paySinglePayPal(productId) {
+            const p = PRODUCTS.find(item => item.id === productId);
+            if (!p) return;
+            const msg = `Pagamento PayPal effettuato per: ${p.name} (${formatPrice(p.price)}).`;
+            openPayPalWithSummary(p.price, msg);
+        }
+
+        function openPayPalWithSummary(amount, summaryText) {
+            if (SHOP_CONFIG.paypalMeUsername === "TuoNomePayPal") {
+                alert("Nota per il titolare: sostituisci 'TuoNomePayPal' con il tuo username PayPal.Me nel codice. Ora ti mostro il riepilogo ordine su WhatsApp.");
+                openWhatsAppWithText(summaryText);
+                return;
+            }
+            openPayPalAmount(amount);
+        }
+
+        function quickWhatsAppInquiry() {
+            const msg = `Buongiorno *${SHOP_CONFIG.shopName}* (Via Carlo Maderno, 1, Como - Monte Olimpino), vorrei informazioni su fiori, vasi, candele o consegna a domicilio / alla tomba.`;
+            openWhatsAppWithText(msg);
+        }
+
+        initContactLinks();
+        renderTabs();
+        renderProducts();
+        updateCartUI();
+    </script>
+</body>
+</html>
